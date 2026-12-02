@@ -141,11 +141,15 @@ nav{left:auto;right:16px;transform:none;padding:8px}
 #menuPanel{left:auto;right:16px;transform:none}
 .qual-photo img{height:min(380px,64vw)}
 @media(max-width:800px){.qual-photo{order:-1}}
+nav{left:50%;right:auto;transform:translateX(-50%);padding:10px 22px}
+#burger{display:none}
+#menuPanel{left:50%;right:auto;transform:translateX(-50%)}
+@media(max-width:800px){nav{left:auto;right:16px;transform:none;padding:8px}nav a{display:none}#burger{display:grid}#menuPanel{left:auto;right:16px;transform:none}}
 </style>
 </head>
 <body>
 
-<nav aria-label="Navigation"><button id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></nav><div id="menuPanel"><a href="#top">Accueil</a><a href="#who">Qui suis-je</a><a href="#work">Mon travail</a><a href="#case">Étude de cas</a><a href="#photo">Photographie</a><a href="#contact">Contact</a></div>
+<nav aria-label="Navigation"><a href="#top">Krystal Semsi</a><a href="#work">Mon travail</a><a href="#case">Étude de cas</a><a href="#contact">Contact</a><button id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></nav><div id="menuPanel"><a href="#top">Accueil</a><a href="#who">Qui suis-je</a><a href="#work">Mon travail</a><a href="#case">Étude de cas</a><a href="#photo">Photographie</a><a href="#contact">Contact</a></div>
 
 <section class="heroB" id="top">
   <div class="ghostB" aria-hidden="true">KRYSTAL SEMSI</div>
